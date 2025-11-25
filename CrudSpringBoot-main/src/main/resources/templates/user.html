@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Simple Navbar Styles */
+        .navbar {
+            background-color: #033870;
+            overflow: hidden;
+            padding: 10px 20px;
+        }
+
+        .navbar a {
+            float: left;
+            color: white;
+            text-align: center;
+            padding: 10px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        .navbar a:hover {
+            background-color: #1670be;
+        }
+
+        @media (max-width: 600px) {
+            .navbar a {
+                float: none;
+                display: block;
+                text-align: left;
+            }
+        }
+        h1{
+
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="navbar">
+        <a th:href="@{/}">Home</a>
+        <a th:href="@{/login}"></a>
+        <a th:href="@{/register}"></a>
+        <a th:href="@{/contact}"></a>
+        <form th:action="@{/logout}" th:object="${session.user}" method="post">
+
+            <button type="submit"> Logout</button>
+
+
+
+
+        </form>
+    </div>
+
+    <h4 th:text="${msg}"></h4>
+
+    
+
+    <h1>Welcome to the user page..!</h1>
+
+</body>
+</html>

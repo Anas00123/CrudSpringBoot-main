@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <section class="header">
+        <div class="navbar">
+            <div class="left">
+                <img src="/image/erplogo.png" alt="">
+
+            </div>
+            <div class="right">
+                <ul class="nav-list">
+
+
+                    <li><a th:href="@{/}">HOME</a></li>
+                    <li><a th:href="@{/showRecords}">SHOW USERS</a></li>
+                    <li><a th:href="@{/showForm}"> Register</a></li>
+                    <li><a th:href="@{/login}">Login</a></li>
+                </ul>
+
+
+
+            </div>
+
+
+        </div>
+
+
+
+    </section>
+    
+</body>
+</html>
